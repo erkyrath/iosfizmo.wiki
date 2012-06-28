@@ -1,1 +1,1 @@
-Welcome to the iosfizmo wiki!
+[[How to Turn Your Inform Game Into an iOS App]]
