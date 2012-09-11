@@ -6,6 +6,12 @@ Let's start with:
 
 ## The Requirements
 
+**You must have an Inform game compiled as a Z-code game file.**
+
+If you have a Glulx game, [read this page instead][glulx-doc].
+
+[glulx-doc]: https://github.com/erkyrath/iosglulxe/wiki/How-to-Turn-Your-Inform-Game-Into-an-iOS-App
+
 **You must have a Mac and the latest version of MacOS.**
 
 **You must have [Xcode][] installed on your Mac.**
@@ -24,10 +30,6 @@ Let's start with:
 
 ## What Doesn't Work Yet
 
-**You must have an Inform game compiled as a Z-code game file.**
-
-I am working on Glulx support but it is not yet complete.
-
 **There is no good way to upgrade your game file once you release it.**
 
 Or rather, if you do, everybody's saved games will break. You know how, in an IF game, saved game files have to match the exact version of the game? That's still true. So if you release an update with a different game file, your players will find all their progress erased. You don't want to do that to them.
@@ -41,8 +43,6 @@ Unfortunately, even that much of a plan is still theoretical. I will update this
 **Menus don't work nicely.**
 
 That is, the standard Inform menus that appear in the status window. They're not *broken* -- you can cycle through the menu by tapping the "P" and "N" keys on the virtual keyboard. However, players who aren't already IF fans will probably be confused by this.
-
-(Also, there's a bug where the game can start up with the status window at menu-height, even after the menu has been closed.)
 
 Overall, it is better to rebuild your game without menus, and move your HELP and ABOUT information to the app's help screen. More on that later.
 
